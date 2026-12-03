@@ -1,0 +1,11 @@
+{
+  "name": "SpaceMatchPlayModeTests",
+  "references": [
+    "SpaceMatchRuntime",
+    "BasicMatchRuntime",
+    "UnityEngine.UI"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "SpaceMatchEditModeTests",
+  "references": [
+    "SpaceMatchRuntime",
+    "BasicMatchRuntime",
+    "UnityEngine.TestRunner",
+    "UnityEditor.TestRunner"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ]
+}

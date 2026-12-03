@@ -1,0 +1,7 @@
+{
+    "name": "BasicMatchRuntime",
+    "references": [
+        "UnityEngine.UI"
+    ],
+    "autoReferenced": true
+}

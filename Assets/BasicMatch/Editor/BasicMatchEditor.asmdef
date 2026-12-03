@@ -1,0 +1,10 @@
+{
+    "name": "BasicMatchEditor",
+    "references": [
+        "BasicMatchRuntime"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "autoReferenced": true
+}

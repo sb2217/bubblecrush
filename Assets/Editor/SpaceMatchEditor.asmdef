@@ -1,0 +1,10 @@
+{
+  "name": "SpaceMatchEditor",
+  "references": [
+    "SpaceMatchRuntime"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "autoReferenced": true
+}

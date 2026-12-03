@@ -1,0 +1,7 @@
+{
+  "name": "SpaceMatchRuntime",
+  "references": [
+    "UnityEngine.UI"
+  ],
+  "autoReferenced": true
+}
